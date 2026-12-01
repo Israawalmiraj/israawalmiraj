@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
+  <title id="title">Hot pink flow field</title>
+  <desc id="desc">Elegant flowing hot-pink lines and glowing points on a near-black background.</desc>
+  <defs>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff1493"/>
+      <stop offset=".52" stop-color="#ff00b8"/>
+      <stop offset="1" stop-color="#ff69b4"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="210" fill="#090009"/>
+  <g fill="none" stroke="url(#pink)" stroke-width="1.35" opacity=".9">
+    <path d="M-30 22 C180 -45 310 220 510 118 S870 -42 1230 40"/>
+    <path d="M-30 38 C180 -29 310 236 510 134 S870 -26 1230 56"/>
+    <path d="M-30 54 C180 -13 310 252 510 150 S870 -10 1230 72"/>
+    <path d="M-30 70 C180 3 310 268 510 166 S870 6 1230 88"/>
+    <path d="M-30 86 C180 19 310 284 510 182 S870 22 1230 104"/>
+    <path d="M-30 102 C180 35 310 300 510 198 S870 38 1230 120"/>
+    <path d="M-30 118 C180 51 310 316 510 214 S870 54 1230 136"/>
+    <path d="M-30 134 C180 67 310 332 510 230 S870 70 1230 152"/>
+    <path d="M-30 150 C180 83 310 348 510 246 S870 86 1230 168"/>
+    <path d="M-30 166 C180 99 310 364 510 262 S870 102 1230 184"/>
+    <path d="M-30 182 C180 115 310 380 510 278 S870 118 1230 200"/>
+  </g>
+  <g fill="#ff1493" filter="url(#glow)">
+    <circle cx="180" cy="47" r="3.2"/>
+    <circle cx="420" cy="155" r="2.8"/>
+    <circle cx="790" cy="43" r="3.2"/>
+    <circle cx="1080" cy="126" r="2.8"/>
+  </g>
+</svg>
