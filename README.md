@@ -8,7 +8,7 @@
   <i>learning, experimenting, and making things one line at a time.</i>
 </p>
 
-### the year
+### where it begins
 
 A year of curiosity, new ideas, and figuring things out. I'm exploring software development, learning how things work behind the screen, and getting more comfortable turning ideas into code. Still at the beginning of the journey, but excited about what comes next.
 
