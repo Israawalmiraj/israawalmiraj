@@ -1,19 +1,15 @@
 <p align="center">
-  <img src="./assets/flow-field.svg" alt="Israa Zenia — a year as a vector field" width="100%" />
+  <img src="./assets/flow-field.svg" alt="{{name}} — a year as a vector field" width="100%" />
 </p>
 
 ### the year
 
-A year of learning, experimenting, getting things wrong, and figuring things out. Exploring the world of software development one line of code at a time.
+{{year_paragraph}}
 
-Still learning, still building, and curious about what comes next.
+### what came out of it
 
-### currently
+- **{{project_one_name}}** — {{project_one_desc}}
+- **{{project_two_name}}** — {{project_two_desc}}
+- **{{project_three_name}}** — {{project_three_desc}}
 
-Learning, creating, and finding my place in the world of code.
-
----
-
-<p align="center">
-  <i>made with curiosity by Israa Zenia.</i>
-</p>
+— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})
