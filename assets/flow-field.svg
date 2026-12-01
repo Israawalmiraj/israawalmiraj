@@ -1,0 +1,29 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350">
+  <defs>
+    <linearGradient id="pink">
+      <stop stop-color="#FF1493"/>
+      <stop offset="0.5" stop-color="#FF00FF"/>
+      <stop offset="1" stop-color="#FF69B4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="350" fill="#080008"/>
+  <g fill="none" stroke="url(#pink)" stroke-width="1.5" opacity=".85">
+    <path d="M-50 80 C200 -100 350 450 600 160 S950 -80 1250 100"/>
+    <path d="M-50 100 C200 -80 350 470 600 180 S950 -60 1250 120"/>
+    <path d="M-50 120 C200 -60 350 490 600 200 S950 -40 1250 140"/>
+    <path d="M-50 140 C200 -40 350 510 600 220 S950 -20 1250 160"/>
+    <path d="M-50 160 C200 -20 350 530 600 240 S950 0 1250 180"/>
+    <path d="M-50 180 C200 0 350 550 600 260 S950 20 1250 200"/>
+    <path d="M-50 200 C200 20 350 570 600 280 S950 40 1250 220"/>
+    <path d="M-50 220 C200 40 350 590 600 300 S950 60 1250 240"/>
+    <path d="M-50 240 C200 60 350 610 600 320 S950 80 1250 260"/>
+    <path d="M-50 260 C200 80 350 630 600 340 S950 100 1250 280"/>
+  </g>
+  <g fill="#FF1493">
+    <circle cx="180" cy="90" r="4"/>
+    <circle cx="420" cy="240" r="3"/>
+    <circle cx="760" cy="100" r="4"/>
+    <circle cx="1050" cy="230" r="3"/>
+  </g>
+</svg>
