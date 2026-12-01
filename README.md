@@ -10,14 +10,22 @@
 
 ### where it begins
 
-A year of curiosity, new ideas, and figuring things out. I'm exploring software development, learning how things work behind the screen, and getting more comfortable turning ideas into code. Still at the beginning of the journey, but excited about what comes next.
-
-### what came out of it
-
-- **Curiosity** — a growing interest in how software is designed and built
-- **New skills** — learning the fundamentals and trying things out as I go
-- **A starting point** — a place to document what I learn and build next
+A journey of curiosity, new ideas, and figuring things out. I'm exploring software development, learning how things work behind the screen, and getting more comfortable turning ideas into code. Still at the beginning of the journey, but excited about what comes next.
 
 <p align="center">
-  <i>little by little, line by line.</i>
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/israawalmiraj/israawalmiraj/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/israawalmiraj/israawalmiraj/output/snake.svg" />
+    <img alt="Israa's GitHub contribution snake"
+      src="https://raw.githubusercontent.com/israawalmiraj/israawalmiraj/output/snake.svg"
+      width="100%" />
+  </picture>
+</p>
+
+<h3 align="center">Israa Zenia</h3>
+
+<p align="center">
+  <i>curious mind. creative soul. always learning.</i>
 </p>
