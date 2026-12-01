@@ -7,7 +7,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-learning-FF1493?style=for-the-badge&labelColor=17101A" alt="Status: learning" />
-  <img src="https://img.shields.io/badge/theme-hot%20pink-FF69B4?style=for-the-badge&labelColor=17101A" alt="Hot pink theme" />
 </p>
 
 ---
